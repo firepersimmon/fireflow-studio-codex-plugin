@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "fireflow-studio",
+      "name": "fireflow-studio-jp",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/firepersimmon/fireflow-studio-codex-plugin.git",
