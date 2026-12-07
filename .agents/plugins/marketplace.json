@@ -1,0 +1,22 @@
+{
+  "name": "firepersimmon",
+  "interface": {
+    "displayName": "FireFlowStudio Plugins"
+  },
+  "plugins": [
+    {
+      "name": "fireflow-studio",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/firepersimmon/fireflow-studio-codex-plugin.git",
+        "path": "./plugins/fireflow-studio",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}
