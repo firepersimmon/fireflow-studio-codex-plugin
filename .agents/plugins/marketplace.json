@@ -1,7 +1,7 @@
 {
   "name": "firepersimmon",
   "interface": {
-    "displayName": "FireFlowStudio Plugins"
+    "displayName": "FireFlowStudio JP Plugins"
   },
   "plugins": [
     {
@@ -9,8 +9,8 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/firepersimmon/fireflow-studio-codex-plugin.git",
-        "path": "./plugins/fireflow-studio",
-        "ref": "main"
+        "path": "./plugins/fireflow-studio-jp",
+        "ref": "jp"
       },
       "policy": {
         "installation": "AVAILABLE",

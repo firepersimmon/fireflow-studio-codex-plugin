@@ -1,5 +1,5 @@
 {
-  "name": "fireflow-studio",
+  "name": "fireflow-studio-jp",
   "version": "0.1.0",
   "description": "连接 fireflow-studio ，基于 Oauth 在 Codex 内操作无限画布。",
   "author": {
@@ -10,7 +10,7 @@
   "repository": "https://github.com/firepersimmon/fireflow-studio-codex-plugin",
   "skills": "./skills/",
   "interface": {
-    "displayName": "fireflow-studio",
+    "displayName": "fireflow-studio-jp",
     "shortDescription": "连接 fireflow-studio",
     "longDescription": "通过 OAuth 连接 fireflow-studio。",
     "developerName": "firepersimmon",
@@ -24,7 +24,7 @@
     "logo": "./assets/fireflowstudio.png",
     "composerIcon": "./assets/fireflowstudio.png",
     "defaultPrompt": [
-      "使用 fireflow-studio 的 whoami 查看当前授权。"
+      "使用 fireflow-studio-jp 的 whoami 查看当前授权。"
     ]
   },
   "mcpServers": "./.mcp.json"
